@@ -1,0 +1,56 @@
+# =============================================================================
+# 基础配置文件
+# =============================================================================
+# 定义项目的全局路径和资源位置
+# 可通过环境变量覆盖以下默认值，实现多环境（Windows/AutoDL）切换
+# 
+# 环境变量优先级：环境变量 > YAML 配置 > 代码默认值
+# =============================================================================
+
+base:
+  # ---------------------------------------------------------------------------
+  # 数据路径配置
+  # ---------------------------------------------------------------------------
+  video_dir: "D:/Users/Tom/Documents/MyDocuments/Project/Python/MulEmoRecognition/Demo/data/eMotions_balanced_video"    # 视频数据目录
+  # - 存放所有待处理的视频文件
+  # - 可通过环境变量 MER_VIDEO_DIR 覆盖
+  # - Windows 示例: "D:/Data/MulEmoRec/videos"
+  # - Linux 示例: "/root/autodl-tmp/data/video"
+  
+  labels_json: "D:/Users/Tom/Documents/MyDocuments/Project/Python/MulEmoRec/data/Conna/eMotions/eMotions6_balanced_01.json"  # 标签文件路径（JSON 格式）
+  # - 包含样本的情感标注、训练/测试划分等信息
+  # - 可通过环境变量 MER_LABELS_JSON 覆盖
+  # - 注意：数据集 JSON 文件通常是固定的，不建议频繁修改
+
+  # ---------------------------------------------------------------------------
+  # 模型路径配置
+  # ---------------------------------------------------------------------------
+  model_qwen3_vl_2b: "D:/Users/Tom/Documents/MyDocuments/Project/Python/MulEmoRecognition/Demo/model/Qwen/Qwen3-VL-2B-Instruct"   # Qwen3-VL 2B 模型路径
+  # - 轻量级视觉-语言模型，适合快速实验和显存受限场景
+  # - 可通过环境变量 MER_MODEL_QWEN3_VL_2B 覆盖
+  # - 推荐场景：baseline 测试、小规模微调
+  
+  model_qwen3_vl_8b: "D:/Users/Tom/Documents/MyDocuments/Project/Python/MulEmoRecognition/Demo/model/Qwen/Qwen3-VL-8B-Instruct"   # Qwen3-VL 8B 模型路径
+  # - 高性能视觉-语言模型，表达能力更强
+  # - 可通过环境变量 MER_MODEL_QWEN3_VL_8B 覆盖
+  # - 推荐场景：最终评测、需要更高精度的任务
+  # - 注意：需要更多显存（建议 >= 40GB）
+  
+  model_whisper: "D:/Users/Tom/Documents/MyDocuments/Project/Python/MulEmoRecognition/Demo/model/openai/whisper-large-v3-turbo"     # Whisper 语音识别模型路径
+  model_qwen3_asr: "models/Qwen3-ASR-1.7B"     # 语音识别模型路径
+  # - 用于将视频音频转换为文本转录
+  # - 可通过环境变量 MER_MODEL_WHISPER 覆盖
+
+  # ---------------------------------------------------------------------------
+  # 输出路径配置
+  # ---------------------------------------------------------------------------
+  output_root: "./outputs"                                           # 输出根目录
+  # - 所有实验结果（模型检查点、评测报告、日志等）保存于此
+  # - 可通过环境变量 MER_OUTPUT_ROOT 覆盖
+  # - 目录结构：
+  #     outputs/
+  #     ├── runs/          # 每次实验的运行记录
+  #     │   ├── exp01_*   # 基准测试实验
+  #     │   ├── exp02_*   # 音视频联合实验
+  #     │   └── ...
+  #     └── checkpoints/  # 模型检查点（如有）

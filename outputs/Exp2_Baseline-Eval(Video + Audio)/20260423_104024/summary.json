@@ -1,0 +1,150 @@
+{
+  "experiment": "Exp2_Baseline-Eval(Video + Audio)",
+  "models": "/root/autodl-tmp/models/Qwen3-VL-2B-Instruct",
+  "n_samples": 2191,
+  "video": {
+    "num_frames": 16,
+    "fps": null
+  },
+  "metrics": {
+    "accuracy": 0.521223185759927,
+    "confusion_matrix": [
+      [
+        218,
+        3,
+        80,
+        14,
+        21,
+        63,
+        0
+      ],
+      [
+        19,
+        102,
+        18,
+        1,
+        5,
+        46,
+        0
+      ],
+      [
+        94,
+        6,
+        169,
+        14,
+        21,
+        96,
+        0
+      ],
+      [
+        48,
+        5,
+        190,
+        125,
+        17,
+        14,
+        0
+      ],
+      [
+        16,
+        17,
+        47,
+        5,
+        270,
+        45,
+        0
+      ],
+      [
+        34,
+        47,
+        55,
+        0,
+        6,
+        258,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "confusion_labels": [
+      "Excitation",
+      "Fear",
+      "Neutral",
+      "Relaxation",
+      "Sadness",
+      "Tension",
+      "__unknown__"
+    ],
+    "classification_report": {
+      "Excitation": {
+        "precision": 0.5081585081585082,
+        "recall": 0.545,
+        "f1-score": 0.525934861278649,
+        "support": 400.0
+      },
+      "Fear": {
+        "precision": 0.5666666666666667,
+        "recall": 0.5340314136125655,
+        "f1-score": 0.5498652291105122,
+        "support": 191.0
+      },
+      "Neutral": {
+        "precision": 0.3023255813953488,
+        "recall": 0.4225,
+        "f1-score": 0.3524504692387904,
+        "support": 400.0
+      },
+      "Relaxation": {
+        "precision": 0.7861635220125787,
+        "recall": 0.3125,
+        "f1-score": 0.4472271914132379,
+        "support": 400.0
+      },
+      "Sadness": {
+        "precision": 0.7941176470588235,
+        "recall": 0.675,
+        "f1-score": 0.7297297297297297,
+        "support": 400.0
+      },
+      "Tension": {
+        "precision": 0.4942528735632184,
+        "recall": 0.645,
+        "f1-score": 0.559652928416486,
+        "support": 400.0
+      },
+      "__unknown__": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "micro avg": {
+        "precision": 0.5216994061215167,
+        "recall": 0.521223185759927,
+        "f1-score": 0.5214611872146119,
+        "support": 2191.0
+      },
+      "macro avg": {
+        "precision": 0.4930978284078778,
+        "recall": 0.44771877337322363,
+        "f1-score": 0.45212291559820067,
+        "support": 2191.0
+      },
+      "weighted avg": {
+        "precision": 0.5761025039747715,
+        "recall": 0.521223185759927,
+        "f1-score": 0.5253410911870675,
+        "support": 2191.0
+      }
+    },
+    "n_unknown_pred": 0
+  },
+  "outputs_note": "逐条模型原文见 model_outputs.jsonl；表格见 predictions.csv"
+}

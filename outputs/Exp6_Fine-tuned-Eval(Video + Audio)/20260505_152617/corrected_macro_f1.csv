@@ -1,0 +1,9 @@
+﻿情感类别,F1分数
+Excitation,0.7114
+Fear,0.8492
+Neutral,0.6374
+Relaxation,0.8439
+Sadness,0.8238
+Tension,0.7326
+
+Macro-F1 (6类),0.7664

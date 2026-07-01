@@ -1,0 +1,151 @@
+{
+  "experiment": "Exp6_Fine-tuned-Eval(Video + Audio)",
+  "models": "/data/cby/MulEmoRec/models/Qwen3-VL-2B-Instruct",
+  "n_samples": 2893,
+  "video": {
+    "num_frames": 16,
+    "fps": null
+  },
+  "metrics": {
+    "accuracy": 0.7296923608710681,
+    "confusion_matrix": [
+      [
+        693,
+        1,
+        61,
+        20,
+        9,
+        40,
+        0
+      ],
+      [
+        11,
+        134,
+        8,
+        8,
+        0,
+        28,
+        0
+      ],
+      [
+        115,
+        0,
+        334,
+        54,
+        5,
+        62,
+        0
+      ],
+      [
+        35,
+        1,
+        34,
+        387,
+        2,
+        2,
+        0
+      ],
+      [
+        47,
+        0,
+        29,
+        13,
+        253,
+        57,
+        0
+      ],
+      [
+        76,
+        1,
+        57,
+        1,
+        2,
+        310,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "confusion_labels": [
+      "Excitation",
+      "Fear",
+      "Neutral",
+      "Relaxation",
+      "Sadness",
+      "Tension",
+      "__unknown__"
+    ],
+    "classification_report": {
+      "Excitation": {
+        "precision": 0.7093142272262026,
+        "recall": 0.84,
+        "f1-score": 0.7691453940066593,
+        "support": 825.0
+      },
+      "Fear": {
+        "precision": 0.9781021897810219,
+        "recall": 0.708994708994709,
+        "f1-score": 0.8220858895705522,
+        "support": 189.0
+      },
+      "Neutral": {
+        "precision": 0.638623326959847,
+        "recall": 0.583916083916084,
+        "f1-score": 0.6100456621004566,
+        "support": 572.0
+      },
+      "Relaxation": {
+        "precision": 0.8012422360248447,
+        "recall": 0.8394793926247288,
+        "f1-score": 0.8199152542372882,
+        "support": 461.0
+      },
+      "Sadness": {
+        "precision": 0.933579335793358,
+        "recall": 0.6340852130325815,
+        "f1-score": 0.755223880597015,
+        "support": 399.0
+      },
+      "Tension": {
+        "precision": 0.6212424849699398,
+        "recall": 0.6935123042505593,
+        "f1-score": 0.6553911205073996,
+        "support": 447.0
+      },
+      "__unknown__": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "micro avg": {
+        "precision": 0.7304498269896194,
+        "recall": 0.7296923608710681,
+        "f1-score": 0.7300708974580667,
+        "support": 2893.0
+      },
+      "macro avg": {
+        "precision": 0.6688719715364593,
+        "recall": 0.6142839575455232,
+        "f1-score": 0.6331153144313387,
+        "support": 2893.0
+      },
+      "weighted avg": {
+        "precision": 0.7448684102737052,
+        "recall": 0.7296923608710681,
+        "f1-score": 0.7297408895036971,
+        "support": 2893.0
+      }
+    },
+    "n_unknown_pred": 0
+  },
+  "outputs_note": "逐条模型原文见 model_outputs.jsonl；表格见 predictions.csv",
+  "adapter": "/data/cby/MulEmoRec/outputs/Exp4_LoRA-Fine-tune/20260515_135126/adapter_epoch_1"
+}

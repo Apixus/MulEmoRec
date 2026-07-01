@@ -1,0 +1,10 @@
+{
+  "total_samples": 10954,
+  "empty_transcriptions": 133,
+  "non_empty_transcriptions": 10821,
+  "vad_pass_rate": 98.7858316596677,
+  "transcription_success_rate": 98.7858316596677,
+  "avg_transcription_length": 60.42477633741099,
+  "max_transcription_length": 743,
+  "min_transcription_length": 0
+}

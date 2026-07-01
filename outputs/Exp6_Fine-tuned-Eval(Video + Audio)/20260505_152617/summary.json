@@ -1,0 +1,151 @@
+{
+  "experiment": "Exp6_Fine-tuned-Eval(Video + Audio)",
+  "models": "/root/autodl-tmp/models/Qwen3-VL-2B-Instruct",
+  "n_samples": 2191,
+  "video": {
+    "num_frames": 16,
+    "fps": null
+  },
+  "metrics": {
+    "accuracy": 0.7553628480146052,
+    "confusion_matrix": [
+      [
+        297,
+        3,
+        45,
+        10,
+        15,
+        29,
+        0
+      ],
+      [
+        3,
+        152,
+        5,
+        3,
+        4,
+        24,
+        0
+      ],
+      [
+        55,
+        1,
+        261,
+        23,
+        16,
+        44,
+        0
+      ],
+      [
+        30,
+        1,
+        34,
+        327,
+        6,
+        1,
+        0
+      ],
+      [
+        19,
+        1,
+        29,
+        12,
+        318,
+        21,
+        0
+      ],
+      [
+        31,
+        9,
+        45,
+        0,
+        13,
+        300,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "confusion_labels": [
+      "Excitation",
+      "Fear",
+      "Neutral",
+      "Relaxation",
+      "Sadness",
+      "Tension",
+      "__unknown__"
+    ],
+    "classification_report": {
+      "Excitation": {
+        "precision": 0.6827586206896552,
+        "recall": 0.7425,
+        "f1-score": 0.7113772455089821,
+        "support": 400.0
+      },
+      "Fear": {
+        "precision": 0.9101796407185628,
+        "recall": 0.7958115183246073,
+        "f1-score": 0.8491620111731844,
+        "support": 191.0
+      },
+      "Neutral": {
+        "precision": 0.6229116945107399,
+        "recall": 0.6525,
+        "f1-score": 0.6373626373626373,
+        "support": 400.0
+      },
+      "Relaxation": {
+        "precision": 0.872,
+        "recall": 0.8175,
+        "f1-score": 0.8438709677419355,
+        "support": 400.0
+      },
+      "Sadness": {
+        "precision": 0.8548387096774194,
+        "recall": 0.795,
+        "f1-score": 0.8238341968911918,
+        "support": 400.0
+      },
+      "Tension": {
+        "precision": 0.7159904534606205,
+        "recall": 0.75,
+        "f1-score": 0.7326007326007326,
+        "support": 400.0
+      },
+      "__unknown__": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "micro avg": {
+        "precision": 0.7567443987197073,
+        "recall": 0.7553628480146052,
+        "f1-score": 0.7560529922338968,
+        "support": 2191.0
+      },
+      "macro avg": {
+        "precision": 0.6655255884367139,
+        "recall": 0.6504730740463724,
+        "f1-score": 0.6568868273255234,
+        "support": 2191.0
+      },
+      "weighted avg": {
+        "precision": 0.7636896863133817,
+        "recall": 0.7553628480146052,
+        "f1-score": 0.7584702218969739,
+        "support": 2191.0
+      }
+    },
+    "n_unknown_pred": 0
+  },
+  "outputs_note": "逐条模型原文见 model_outputs.jsonl；表格见 predictions.csv",
+  "adapter": "outputs/Exp4_LoRA-Fine-tune(Video + Audio)/20260504_093459/adapter"
+}

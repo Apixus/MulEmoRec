@@ -1,0 +1,150 @@
+{
+  "experiment": "Exp1_Baseline-Eval(Video Only)",
+  "models": "/data/cby/MulEmoRec/models/Qwen3-VL-2B-Instruct",
+  "n_samples": 2893,
+  "video": {
+    "num_frames": 16,
+    "fps": null
+  },
+  "metrics": {
+    "accuracy": 0.541306602143104,
+    "confusion_matrix": [
+      [
+        488,
+        4,
+        194,
+        18,
+        33,
+        87,
+        0
+      ],
+      [
+        32,
+        81,
+        29,
+        0,
+        2,
+        45,
+        0
+      ],
+      [
+        118,
+        3,
+        279,
+        33,
+        24,
+        114,
+        0
+      ],
+      [
+        72,
+        2,
+        166,
+        190,
+        16,
+        15,
+        0
+      ],
+      [
+        19,
+        10,
+        64,
+        5,
+        241,
+        58,
+        0
+      ],
+      [
+        43,
+        27,
+        73,
+        0,
+        17,
+        287,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "confusion_labels": [
+      "Excitation",
+      "Fear",
+      "Neutral",
+      "Relaxation",
+      "Sadness",
+      "Tension",
+      "__unknown__"
+    ],
+    "classification_report": {
+      "Excitation": {
+        "precision": 0.6321243523316062,
+        "recall": 0.5915151515151515,
+        "f1-score": 0.6111458985597996,
+        "support": 825.0
+      },
+      "Fear": {
+        "precision": 0.6377952755905512,
+        "recall": 0.42857142857142855,
+        "f1-score": 0.5126582278481012,
+        "support": 189.0
+      },
+      "Neutral": {
+        "precision": 0.34658385093167704,
+        "recall": 0.48776223776223776,
+        "f1-score": 0.40522875816993464,
+        "support": 572.0
+      },
+      "Relaxation": {
+        "precision": 0.7723577235772358,
+        "recall": 0.4121475054229935,
+        "f1-score": 0.5374823196605375,
+        "support": 461.0
+      },
+      "Sadness": {
+        "precision": 0.7237237237237237,
+        "recall": 0.6040100250626567,
+        "f1-score": 0.6584699453551912,
+        "support": 399.0
+      },
+      "Tension": {
+        "precision": 0.4735973597359736,
+        "recall": 0.6420581655480985,
+        "f1-score": 0.5451092117758785,
+        "support": 447.0
+      },
+      "__unknown__": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "micro avg": {
+        "precision": 0.5420560747663551,
+        "recall": 0.541306602143104,
+        "f1-score": 0.5416810792113456,
+        "support": 2893.0
+      },
+      "macro avg": {
+        "precision": 0.5123117551272525,
+        "recall": 0.4522949305546523,
+        "f1-score": 0.46715633733849177,
+        "support": 2893.0
+      },
+      "weighted avg": {
+        "precision": 0.5865235245869201,
+        "recall": 0.541306602143104,
+        "f1-score": 0.5485832341072848,
+        "support": 2893.0
+      }
+    },
+    "n_unknown_pred": 0
+  },
+  "outputs_note": "逐条模型原文见 model_outputs.jsonl；表格见 predictions.csv"
+}

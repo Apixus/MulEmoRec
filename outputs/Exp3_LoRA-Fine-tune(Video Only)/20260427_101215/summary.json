@@ -1,0 +1,22 @@
+{
+  "experiment": "Exp3_LoRA-Fine-tune(Video Only)",
+  "models": "/root/autodl-tmp/models/Qwen3-VL-2B-Instruct",
+  "epochs": 5,
+  "train_samples": 8763,
+  "lora": {
+    "r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj"
+    ],
+    "bias": "none"
+  },
+  "video": "/root/autodl-tmp/data/video",
+  "use_audio": false,
+  "final_step": 43815,
+  "path": "..\\outputs\\Exp3_LoRA-Fine-tune(Video Only)\\20260427_101215"
+}

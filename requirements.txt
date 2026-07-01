@@ -1,0 +1,31 @@
+# Core dependencies
+torch==2.8.0+cu128
+torchvision==0.23.0+cu128
+transformers==5.5.3
+peft==0.18.1
+accelerate==1.13.0
+
+# Video processing
+av==17.0.0
+opencv-python==4.13.0.92
+
+# Audio processing
+whisper==1.1.10
+
+# Data processing and visualization
+scikit-learn==1.8.0
+matplotlib==3.10.5
+seaborn==0.13.2
+pandas==3.0.2
+numpy==2.3.2
+
+# Utilities
+tqdm==4.66.2
+pyyaml==6.0.2
+huggingface-hub==1.10.1
+safetensors==0.7.0
+tokenizers==0.22.2
+Pillow==11.3.0
+joblib==1.5.3
+scipy==1.17.1
+requests==2.31.0
